@@ -182,7 +182,7 @@ export function Contact() {
               </h3>
 
               <InfoRow icon={<MapPin className="w-4 h-4" />} label="Localização">
-                São Paulo — SP, Brasil
+                Santa Rita, Mendes — RJ, Brasil
                 <br />
                 <span className="text-muted-foreground/60 text-xs">
                   Endereço exato enviado após confirmação

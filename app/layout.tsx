@@ -16,14 +16,15 @@ const spaceGrotesk = Space_Grotesk({
 })
 
 export const metadata: Metadata = {
-  title: 'Duda Campos — Tattoo Artist | São Paulo',
+  title: 'Duda Campos — Tattoo Artist | Mendes, RJ',
   description:
-    'Tatuagens autorais de alto nível. Especialista em Blackwork, Realismo, Minimalista, Geométrico e Oriental. Agende sua sessão em São Paulo.',
+    'Tatuagens autorais de alto nível. Especialista em Blackwork, Realismo, Minimalista, Geométrico e Oriental. Agende sua sessão em Mendes, RJ.',
   keywords: [
     'tatuagem',
     'tattoo',
     'tatuador',
-    'São Paulo',
+    'Mendes RJ',
+    'Santa Rita',
     'blackwork',
     'realismo',
     'minimalista',
@@ -32,7 +33,7 @@ export const metadata: Metadata = {
   authors: [{ name: 'Duda Campos' }],
   openGraph: {
     title: 'Duda Campos — Tattoo Artist',
-    description: 'Tatuagens autorais de alto nível em São Paulo.',
+    description: 'Tatuagens autorais de alto nível em Mendes, RJ.',
     type: 'website',
     locale: 'pt_BR',
   },

@@ -95,7 +95,7 @@ export function Footer() {
               Contato
             </h3>
             <div className="flex flex-col gap-3 text-sm text-muted-foreground">
-              <span>São Paulo — SP, Brasil</span>
+              <span>Santa Rita, Mendes — RJ, Brasil</span>
               <a
                 href={socialLinks.whatsapp}
                 className="hover:text-foreground transition-colors"
